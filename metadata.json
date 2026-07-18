@@ -1,0 +1,6 @@
+{
+  "name": "Apex Grammar School",
+  "description": "A comprehensive, premium School Management System Android application containing interactive public landing pages and secure dashboards for Admins, Teachers, Students, Parents, Accountants, and Librarians.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
